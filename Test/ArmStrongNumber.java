@@ -1,0 +1,24 @@
+import java.util.Scanner;
+public class ArmStrongNumber {
+    public static void main(String[] args) {
+        int arm=0,a,b,c,d,no;
+        Scanner sp=new Scanner(System.in);
+        System.out.println("Enter any number for checking :");
+        no=sp.nextInt();
+        d=no;
+        while(no>0)
+        {
+            a=no%10;
+            no=no/10;
+            arm=arm+a*a*a;
+        }
+        if(arm==d)
+        {
+            System.out.println("ArmStrongNumber");
+        }
+        else
+        {
+            System.out.println("Not a ArmStrongNumber");
+        }
+    }
+}

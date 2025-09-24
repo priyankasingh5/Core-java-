@@ -1,0 +1,1 @@
+CustomThread2 t3 = new CustomThread2(st, "three");
